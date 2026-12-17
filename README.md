@@ -99,10 +99,3 @@ pip install "gluonts[torch]==0.15.1"
 
 3. Ensure `Data/LondonBikeRentalData.csv` is available locally or update the `csv_path` configuration to point to its location.
 4. Run the notebook cells from top to bottom.
-
-## Limitations and Next Steps
-
-- The covariates must include valid known values for the forecast period. This notebook approximates future covariates using the previous year's observations.
-- The implementation demonstrates a forecasting workflow rather than an operational forecasting system.
-- The AutoML-selected configuration should be validated with rolling-origin backtests and compared against seasonal naive, weekly, or classical time-series baselines.
-- Additional rolling-origin evaluation would provide a more robust estimate of out-of-sample performance than a single 14-day holdout period.
